@@ -1,0 +1,91 @@
+worker_id,first_name,last_name,role,email,is_active
+WRK-A0001,Declan,Ashford,Supervisor,,True
+WRK-A0002,Grzegorz,Kowalski,Scaffolder,,True
+WRK-A0003,Vincent,Westbrook,Skilled Tradesperson,,True
+WRK-A0004,Simon,Hemsworth,Scaffolder,,True
+WRK-A0005,Vincent,Dabrowski,Labourer,,True
+WRK-A0006,Simon,Whitmore,Insulation Engineer,,True
+WRK-A0007,Colin,Kaminski,Supervisor,,True
+WRK-A0008,Stuart,Whitmore,Supervisor,,True
+WRK-A0009,Marek,Ashford,Labourer,,True
+WRK-A0010,Colin,Szymanski,Scaffolder,,True
+WRK-A0011,Derek,Garnier,Insulation Engineer,,True
+WRK-A0012,Sean,Doherty,Scaffolder,,True
+WRK-A0013,Lukasz,Kilbride,Skilled Tradesperson,,True
+WRK-A0014,Nathan,Rousseau,Supervisor,,True
+WRK-A0015,Vincent,Nowak,Labourer,,True
+WRK-A0016,Graham,Kaminski,Supervisor,,True
+WRK-A0017,Gregory,Whitmore,Skilled Tradesperson,,True
+WRK-A0018,Ewa,Doherty,Supervisor,,True
+WRK-A0019,Michal,Nowak,Skilled Tradesperson,,True
+WRK-A0020,Tadeusz,Nowak,Supervisor,,True
+WRK-A0021,Trevor,Lefevre,Scaffolder,,True
+WRK-A0022,Michal,Szymanski,Scaffolder,,True
+WRK-A0023,Simon,Westbrook,Labourer,,True
+WRK-A0024,Jakub,Thornton,Labourer,,True
+WRK-A0025,Grzegorz,Wojcik,Supervisor,,True
+WRK-A0026,Jacob,Pendleton,Labourer,,True
+WRK-A0027,Colin,Zielinski,Skilled Tradesperson,,True
+WRK-A0028,Owen,Linford,Labourer,,True
+WRK-A0029,Jakub,Kowalski,Insulation Engineer,,True
+WRK-A0030,Aaron,Zielinski,Skilled Tradesperson,,True
+WRK-A0031,Michal,Rousseau,Labourer,,True
+WRK-A0032,Marc,Mulligan,Insulation Engineer,,True
+WRK-A0033,Wayne,Kowalski,Insulation Engineer,,True
+WRK-A0034,Grzegorz,Rousseau,Supervisor,,True
+WRK-A0035,Nathan,Whitmore,Supervisor,,True
+WRK-A0036,Tomasz,Pendleton,Insulation Engineer,,True
+WRK-A0037,Eamonn,Garnier,Scaffolder,,True
+WRK-A0038,Declan,Doherty,Labourer,,True
+WRK-A0039,Owen,Ashford,Supervisor,,True
+WRK-A0040,Stuart,Nowak,Skilled Tradesperson,,True
+WRK-A0041,Colin,Thornton,Labourer,,True
+WRK-A0042,Owen,Garnier,Supervisor,,True
+WRK-A0043,Grzegorz,Thornton,Skilled Tradesperson,,True
+WRK-A0044,Jakub,Whitmore,Skilled Tradesperson,,True
+WRK-A0045,Eamonn,Mulligan,Labourer,,True
+WRK-A0046,Vincent,Doherty,Scaffolder,,True
+WRK-A0047,Jacob,Zielinski,Labourer,,True
+WRK-A0048,Pawel,Thornton,Insulation Engineer,,True
+WRK-A0049,Tadeusz,Szymanski,Insulation Engineer,,True
+WRK-A0050,Colin,Zielinski,Insulation Engineer,,True
+WRK-A0051,Laurent,Gallagher,Scaffolder,,True
+WRK-A0052,Niall,Hemsworth,Skilled Tradesperson,,True
+WRK-A0053,Grzegorz,Linford,Labourer,,True
+WRK-A0054,Marc,Westbrook,Insulation Engineer,,True
+WRK-A0055,Keith,Zielinski,Skilled Tradesperson,,True
+WRK-A0056,Grzegorz,Doherty,Insulation Engineer,,True
+WRK-A0057,Derek,Finnegan,Scaffolder,,True
+WRK-A0058,Leonard,Finnegan,Scaffolder,,True
+WRK-A0059,Niall,Doherty,Supervisor,,True
+WRK-A0060,Simon,Nowak,Scaffolder,,True
+WRK-A0061,Laurent,Nowak,Labourer,,True
+WRK-A0062,Derek,Westbrook,Skilled Tradesperson,,True
+WRK-A0063,Nigel,Kowalski,Skilled Tradesperson,,True
+WRK-A0064,Malcolm,Wojcik,Labourer,,True
+WRK-A0065,Colin,Kilbride,Labourer,,True
+WRK-A0066,Philip,Pendleton,Skilled Tradesperson,,True
+WRK-A0067,Eamonn,Gallagher,Labourer,,True
+WRK-A0068,Ewa,Thornton,Scaffolder,,True
+WRK-A0069,Ewa,Pendleton,Insulation Engineer,,True
+WRK-A0070,Barry,Kilbride,Scaffolder,,True
+WRK-A0071,Malcolm,Thornton,Skilled Tradesperson,,True
+WRK-A0072,Gregory,Thornton,Skilled Tradesperson,,True
+WRK-A0073,Marc,Hemsworth,Labourer,,True
+WRK-A0074,Derek,Garnier,Skilled Tradesperson,,True
+WRK-A0075,Michal,Lefevre,Supervisor,,True
+WRK-A0076,Jacob,Kilbride,Supervisor,,True
+WRK-A0077,Michal,Westbrook,Skilled Tradesperson,,True
+WRK-A0078,Malcolm,Nowak,Supervisor,,True
+WRK-A0079,Owen,Garnier,Insulation Engineer,,True
+WRK-A0080,Michal,Westbrook,Skilled Tradesperson,,True
+WRK-A0081,Keith,Dabrowski,Skilled Tradesperson,,True
+WRK-A0082,Tadeusz,Finnegan,Scaffolder,,True
+WRK-A0083,Pawel,Westbrook,Labourer,,True
+WRK-A0084,Graham,Rousseau,Labourer,,True
+WRK-A0085,Vincent,Garnier,Supervisor,,True
+WRK-A0086,Trevor,Gallagher,Insulation Engineer,,True
+WRK-A0087,Pawel,Gallagher,Scaffolder,,True
+WRK-A0088,Eamonn,Carlisle,Skilled Tradesperson,,True
+WRK-A0089,Grzegorz,Linford,Skilled Tradesperson,,True
+WRK-A0090,Sean,Ashford,Scaffolder,,True

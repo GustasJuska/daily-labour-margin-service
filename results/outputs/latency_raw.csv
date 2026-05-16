@@ -1,0 +1,501 @@
+endpoint,request_num,latency_ms
+GET /api/sites,1,11.93
+GET /api/sites,2,11.62
+GET /api/sites,3,11.57
+GET /api/sites,4,10.58
+GET /api/sites,5,10.2
+GET /api/sites,6,10.79
+GET /api/sites,7,10.17
+GET /api/sites,8,10.96
+GET /api/sites,9,11.36
+GET /api/sites,10,10.4
+GET /api/sites,11,10.27
+GET /api/sites,12,10.34
+GET /api/sites,13,10.56
+GET /api/sites,14,10.18
+GET /api/sites,15,10.58
+GET /api/sites,16,10.46
+GET /api/sites,17,9.94
+GET /api/sites,18,10.03
+GET /api/sites,19,10.19
+GET /api/sites,20,10.75
+GET /api/sites,21,10.42
+GET /api/sites,22,10.13
+GET /api/sites,23,10.06
+GET /api/sites,24,9.98
+GET /api/sites,25,10.67
+GET /api/sites,26,9.99
+GET /api/sites,27,10.37
+GET /api/sites,28,10.32
+GET /api/sites,29,10.51
+GET /api/sites,30,9.91
+GET /api/sites,31,10.26
+GET /api/sites,32,10.36
+GET /api/sites,33,10.15
+GET /api/sites,34,10.43
+GET /api/sites,35,10.45
+GET /api/sites,36,10.66
+GET /api/sites,37,10.3
+GET /api/sites,38,10.08
+GET /api/sites,39,10.29
+GET /api/sites,40,10.36
+GET /api/sites,41,10.67
+GET /api/sites,42,10.07
+GET /api/sites,43,9.85
+GET /api/sites,44,10.36
+GET /api/sites,45,10.01
+GET /api/sites,46,10.02
+GET /api/sites,47,10.58
+GET /api/sites,48,9.79
+GET /api/sites,49,10.02
+GET /api/sites,50,10.15
+GET /api/sites,51,10.52
+GET /api/sites,52,9.98
+GET /api/sites,53,10.23
+GET /api/sites,54,10.25
+GET /api/sites,55,9.88
+GET /api/sites,56,9.95
+GET /api/sites,57,10.07
+GET /api/sites,58,10.07
+GET /api/sites,59,9.86
+GET /api/sites,60,10.56
+GET /api/sites,61,10.09
+GET /api/sites,62,9.84
+GET /api/sites,63,10.03
+GET /api/sites,64,10.03
+GET /api/sites,65,10.7
+GET /api/sites,66,9.98
+GET /api/sites,67,10.23
+GET /api/sites,68,9.76
+GET /api/sites,69,10.04
+GET /api/sites,70,10.14
+GET /api/sites,71,10.19
+GET /api/sites,72,10.05
+GET /api/sites,73,10.34
+GET /api/sites,74,10.35
+GET /api/sites,75,9.85
+GET /api/sites,76,10.08
+GET /api/sites,77,10.26
+GET /api/sites,78,9.86
+GET /api/sites,79,10.18
+GET /api/sites,80,10.49
+GET /api/sites,81,9.84
+GET /api/sites,82,9.88
+GET /api/sites,83,9.78
+GET /api/sites,84,10.13
+GET /api/sites,85,10.13
+GET /api/sites,86,10.59
+GET /api/sites,87,10.78
+GET /api/sites,88,9.84
+GET /api/sites,89,9.88
+GET /api/sites,90,9.75
+GET /api/sites,91,9.72
+GET /api/sites,92,10.45
+GET /api/sites,93,9.99
+GET /api/sites,94,9.99
+GET /api/sites,95,10.38
+GET /api/sites,96,9.86
+GET /api/sites,97,9.89
+GET /api/sites,98,10.39
+GET /api/sites,99,9.89
+GET /api/sites,100,10.46
+GET /api/margins/SITE-001,1,3.52
+GET /api/margins/SITE-001,2,3.28
+GET /api/margins/SITE-001,3,3.2
+GET /api/margins/SITE-001,4,3.31
+GET /api/margins/SITE-001,5,3.39
+GET /api/margins/SITE-001,6,3.48
+GET /api/margins/SITE-001,7,20.64
+GET /api/margins/SITE-001,8,3.65
+GET /api/margins/SITE-001,9,3.22
+GET /api/margins/SITE-001,10,3.38
+GET /api/margins/SITE-001,11,3.46
+GET /api/margins/SITE-001,12,3.1
+GET /api/margins/SITE-001,13,3.11
+GET /api/margins/SITE-001,14,3.12
+GET /api/margins/SITE-001,15,3.23
+GET /api/margins/SITE-001,16,3.28
+GET /api/margins/SITE-001,17,3.21
+GET /api/margins/SITE-001,18,3.28
+GET /api/margins/SITE-001,19,3.14
+GET /api/margins/SITE-001,20,3.27
+GET /api/margins/SITE-001,21,3.22
+GET /api/margins/SITE-001,22,3.23
+GET /api/margins/SITE-001,23,3.18
+GET /api/margins/SITE-001,24,3.1
+GET /api/margins/SITE-001,25,3.25
+GET /api/margins/SITE-001,26,3.23
+GET /api/margins/SITE-001,27,3.32
+GET /api/margins/SITE-001,28,3.2
+GET /api/margins/SITE-001,29,3.15
+GET /api/margins/SITE-001,30,3.07
+GET /api/margins/SITE-001,31,3.41
+GET /api/margins/SITE-001,32,3.41
+GET /api/margins/SITE-001,33,3.23
+GET /api/margins/SITE-001,34,3.14
+GET /api/margins/SITE-001,35,3.18
+GET /api/margins/SITE-001,36,3.26
+GET /api/margins/SITE-001,37,3.12
+GET /api/margins/SITE-001,38,3.27
+GET /api/margins/SITE-001,39,3.09
+GET /api/margins/SITE-001,40,3.28
+GET /api/margins/SITE-001,41,3.12
+GET /api/margins/SITE-001,42,3.45
+GET /api/margins/SITE-001,43,3.35
+GET /api/margins/SITE-001,44,3.4
+GET /api/margins/SITE-001,45,3.12
+GET /api/margins/SITE-001,46,3.29
+GET /api/margins/SITE-001,47,3.42
+GET /api/margins/SITE-001,48,3.27
+GET /api/margins/SITE-001,49,3.14
+GET /api/margins/SITE-001,50,3.22
+GET /api/margins/SITE-001,51,3.05
+GET /api/margins/SITE-001,52,3.36
+GET /api/margins/SITE-001,53,3.18
+GET /api/margins/SITE-001,54,3.12
+GET /api/margins/SITE-001,55,3.36
+GET /api/margins/SITE-001,56,3.13
+GET /api/margins/SITE-001,57,3.22
+GET /api/margins/SITE-001,58,3.17
+GET /api/margins/SITE-001,59,3.15
+GET /api/margins/SITE-001,60,3.13
+GET /api/margins/SITE-001,61,3.11
+GET /api/margins/SITE-001,62,3.23
+GET /api/margins/SITE-001,63,3.13
+GET /api/margins/SITE-001,64,3.81
+GET /api/margins/SITE-001,65,3.12
+GET /api/margins/SITE-001,66,3.28
+GET /api/margins/SITE-001,67,4.03
+GET /api/margins/SITE-001,68,3.25
+GET /api/margins/SITE-001,69,3.21
+GET /api/margins/SITE-001,70,3.09
+GET /api/margins/SITE-001,71,4.12
+GET /api/margins/SITE-001,72,9.54
+GET /api/margins/SITE-001,73,4.1
+GET /api/margins/SITE-001,74,3.36
+GET /api/margins/SITE-001,75,3.18
+GET /api/margins/SITE-001,76,4.0
+GET /api/margins/SITE-001,77,3.73
+GET /api/margins/SITE-001,78,4.0
+GET /api/margins/SITE-001,79,3.97
+GET /api/margins/SITE-001,80,3.83
+GET /api/margins/SITE-001,81,3.87
+GET /api/margins/SITE-001,82,4.02
+GET /api/margins/SITE-001,83,4.08
+GET /api/margins/SITE-001,84,3.92
+GET /api/margins/SITE-001,85,3.95
+GET /api/margins/SITE-001,86,3.86
+GET /api/margins/SITE-001,87,3.85
+GET /api/margins/SITE-001,88,3.94
+GET /api/margins/SITE-001,89,3.92
+GET /api/margins/SITE-001,90,4.17
+GET /api/margins/SITE-001,91,4.47
+GET /api/margins/SITE-001,92,4.77
+GET /api/margins/SITE-001,93,3.81
+GET /api/margins/SITE-001,94,3.65
+GET /api/margins/SITE-001,95,4.47
+GET /api/margins/SITE-001,96,3.86
+GET /api/margins/SITE-001,97,3.91
+GET /api/margins/SITE-001,98,4.23
+GET /api/margins/SITE-001,99,4.24
+GET /api/margins/SITE-001,100,4.58
+GET /api/margins/SITE-001 (filtered),1,2.83
+GET /api/margins/SITE-001 (filtered),2,2.66
+GET /api/margins/SITE-001 (filtered),3,2.41
+GET /api/margins/SITE-001 (filtered),4,1.91
+GET /api/margins/SITE-001 (filtered),5,2.28
+GET /api/margins/SITE-001 (filtered),6,2.29
+GET /api/margins/SITE-001 (filtered),7,2.09
+GET /api/margins/SITE-001 (filtered),8,1.96
+GET /api/margins/SITE-001 (filtered),9,1.81
+GET /api/margins/SITE-001 (filtered),10,1.85
+GET /api/margins/SITE-001 (filtered),11,1.81
+GET /api/margins/SITE-001 (filtered),12,1.86
+GET /api/margins/SITE-001 (filtered),13,1.73
+GET /api/margins/SITE-001 (filtered),14,1.9
+GET /api/margins/SITE-001 (filtered),15,1.59
+GET /api/margins/SITE-001 (filtered),16,1.6
+GET /api/margins/SITE-001 (filtered),17,1.71
+GET /api/margins/SITE-001 (filtered),18,1.93
+GET /api/margins/SITE-001 (filtered),19,1.66
+GET /api/margins/SITE-001 (filtered),20,1.66
+GET /api/margins/SITE-001 (filtered),21,1.6
+GET /api/margins/SITE-001 (filtered),22,1.59
+GET /api/margins/SITE-001 (filtered),23,2.09
+GET /api/margins/SITE-001 (filtered),24,1.85
+GET /api/margins/SITE-001 (filtered),25,1.64
+GET /api/margins/SITE-001 (filtered),26,1.62
+GET /api/margins/SITE-001 (filtered),27,1.97
+GET /api/margins/SITE-001 (filtered),28,1.73
+GET /api/margins/SITE-001 (filtered),29,1.66
+GET /api/margins/SITE-001 (filtered),30,1.56
+GET /api/margins/SITE-001 (filtered),31,1.55
+GET /api/margins/SITE-001 (filtered),32,1.58
+GET /api/margins/SITE-001 (filtered),33,1.77
+GET /api/margins/SITE-001 (filtered),34,1.7
+GET /api/margins/SITE-001 (filtered),35,1.6
+GET /api/margins/SITE-001 (filtered),36,1.59
+GET /api/margins/SITE-001 (filtered),37,1.53
+GET /api/margins/SITE-001 (filtered),38,1.63
+GET /api/margins/SITE-001 (filtered),39,1.56
+GET /api/margins/SITE-001 (filtered),40,1.59
+GET /api/margins/SITE-001 (filtered),41,1.61
+GET /api/margins/SITE-001 (filtered),42,1.56
+GET /api/margins/SITE-001 (filtered),43,1.78
+GET /api/margins/SITE-001 (filtered),44,1.85
+GET /api/margins/SITE-001 (filtered),45,1.61
+GET /api/margins/SITE-001 (filtered),46,1.6
+GET /api/margins/SITE-001 (filtered),47,1.71
+GET /api/margins/SITE-001 (filtered),48,1.6
+GET /api/margins/SITE-001 (filtered),49,1.67
+GET /api/margins/SITE-001 (filtered),50,1.61
+GET /api/margins/SITE-001 (filtered),51,1.61
+GET /api/margins/SITE-001 (filtered),52,1.56
+GET /api/margins/SITE-001 (filtered),53,1.74
+GET /api/margins/SITE-001 (filtered),54,1.85
+GET /api/margins/SITE-001 (filtered),55,1.83
+GET /api/margins/SITE-001 (filtered),56,1.67
+GET /api/margins/SITE-001 (filtered),57,1.56
+GET /api/margins/SITE-001 (filtered),58,1.61
+GET /api/margins/SITE-001 (filtered),59,1.6
+GET /api/margins/SITE-001 (filtered),60,1.57
+GET /api/margins/SITE-001 (filtered),61,1.62
+GET /api/margins/SITE-001 (filtered),62,1.58
+GET /api/margins/SITE-001 (filtered),63,1.63
+GET /api/margins/SITE-001 (filtered),64,1.87
+GET /api/margins/SITE-001 (filtered),65,1.72
+GET /api/margins/SITE-001 (filtered),66,1.61
+GET /api/margins/SITE-001 (filtered),67,1.6
+GET /api/margins/SITE-001 (filtered),68,1.61
+GET /api/margins/SITE-001 (filtered),69,1.64
+GET /api/margins/SITE-001 (filtered),70,1.62
+GET /api/margins/SITE-001 (filtered),71,1.65
+GET /api/margins/SITE-001 (filtered),72,1.63
+GET /api/margins/SITE-001 (filtered),73,1.64
+GET /api/margins/SITE-001 (filtered),74,1.75
+GET /api/margins/SITE-001 (filtered),75,1.66
+GET /api/margins/SITE-001 (filtered),76,1.64
+GET /api/margins/SITE-001 (filtered),77,1.68
+GET /api/margins/SITE-001 (filtered),78,1.6
+GET /api/margins/SITE-001 (filtered),79,1.62
+GET /api/margins/SITE-001 (filtered),80,1.64
+GET /api/margins/SITE-001 (filtered),81,1.65
+GET /api/margins/SITE-001 (filtered),82,1.64
+GET /api/margins/SITE-001 (filtered),83,1.71
+GET /api/margins/SITE-001 (filtered),84,1.87
+GET /api/margins/SITE-001 (filtered),85,1.76
+GET /api/margins/SITE-001 (filtered),86,1.63
+GET /api/margins/SITE-001 (filtered),87,1.63
+GET /api/margins/SITE-001 (filtered),88,1.63
+GET /api/margins/SITE-001 (filtered),89,1.62
+GET /api/margins/SITE-001 (filtered),90,1.61
+GET /api/margins/SITE-001 (filtered),91,1.6
+GET /api/margins/SITE-001 (filtered),92,1.67
+GET /api/margins/SITE-001 (filtered),93,1.92
+GET /api/margins/SITE-001 (filtered),94,1.83
+GET /api/margins/SITE-001 (filtered),95,1.71
+GET /api/margins/SITE-001 (filtered),96,1.67
+GET /api/margins/SITE-001 (filtered),97,1.66
+GET /api/margins/SITE-001 (filtered),98,1.64
+GET /api/margins/SITE-001 (filtered),99,1.63
+GET /api/margins/SITE-001 (filtered),100,1.62
+GET /api/margins/compare,1,5.24
+GET /api/margins/compare,2,4.94
+GET /api/margins/compare,3,4.78
+GET /api/margins/compare,4,4.71
+GET /api/margins/compare,5,5.26
+GET /api/margins/compare,6,4.98
+GET /api/margins/compare,7,5.29
+GET /api/margins/compare,8,5.25
+GET /api/margins/compare,9,4.84
+GET /api/margins/compare,10,4.62
+GET /api/margins/compare,11,5.0
+GET /api/margins/compare,12,4.97
+GET /api/margins/compare,13,4.65
+GET /api/margins/compare,14,4.76
+GET /api/margins/compare,15,5.22
+GET /api/margins/compare,16,5.14
+GET /api/margins/compare,17,4.81
+GET /api/margins/compare,18,5.24
+GET /api/margins/compare,19,20.93
+GET /api/margins/compare,20,6.47
+GET /api/margins/compare,21,5.87
+GET /api/margins/compare,22,5.32
+GET /api/margins/compare,23,4.77
+GET /api/margins/compare,24,5.32
+GET /api/margins/compare,25,5.12
+GET /api/margins/compare,26,4.85
+GET /api/margins/compare,27,4.89
+GET /api/margins/compare,28,5.12
+GET /api/margins/compare,29,5.9
+GET /api/margins/compare,30,5.31
+GET /api/margins/compare,31,5.02
+GET /api/margins/compare,32,5.27
+GET /api/margins/compare,33,5.31
+GET /api/margins/compare,34,6.11
+GET /api/margins/compare,35,5.3
+GET /api/margins/compare,36,5.17
+GET /api/margins/compare,37,5.49
+GET /api/margins/compare,38,4.8
+GET /api/margins/compare,39,4.73
+GET /api/margins/compare,40,4.6
+GET /api/margins/compare,41,4.53
+GET /api/margins/compare,42,4.7
+GET /api/margins/compare,43,4.52
+GET /api/margins/compare,44,4.78
+GET /api/margins/compare,45,4.69
+GET /api/margins/compare,46,4.99
+GET /api/margins/compare,47,4.82
+GET /api/margins/compare,48,4.73
+GET /api/margins/compare,49,4.56
+GET /api/margins/compare,50,4.47
+GET /api/margins/compare,51,4.77
+GET /api/margins/compare,52,4.55
+GET /api/margins/compare,53,4.56
+GET /api/margins/compare,54,4.61
+GET /api/margins/compare,55,4.76
+GET /api/margins/compare,56,4.75
+GET /api/margins/compare,57,4.44
+GET /api/margins/compare,58,4.52
+GET /api/margins/compare,59,4.55
+GET /api/margins/compare,60,4.71
+GET /api/margins/compare,61,4.52
+GET /api/margins/compare,62,4.8
+GET /api/margins/compare,63,4.58
+GET /api/margins/compare,64,4.6
+GET /api/margins/compare,65,4.7
+GET /api/margins/compare,66,4.65
+GET /api/margins/compare,67,4.54
+GET /api/margins/compare,68,4.49
+GET /api/margins/compare,69,4.87
+GET /api/margins/compare,70,4.42
+GET /api/margins/compare,71,4.59
+GET /api/margins/compare,72,4.55
+GET /api/margins/compare,73,4.56
+GET /api/margins/compare,74,4.45
+GET /api/margins/compare,75,4.48
+GET /api/margins/compare,76,4.42
+GET /api/margins/compare,77,4.59
+GET /api/margins/compare,78,4.66
+GET /api/margins/compare,79,4.47
+GET /api/margins/compare,80,4.73
+GET /api/margins/compare,81,4.69
+GET /api/margins/compare,82,4.72
+GET /api/margins/compare,83,4.74
+GET /api/margins/compare,84,4.79
+GET /api/margins/compare,85,19.98
+GET /api/margins/compare,86,5.99
+GET /api/margins/compare,87,5.35
+GET /api/margins/compare,88,5.27
+GET /api/margins/compare,89,4.88
+GET /api/margins/compare,90,5.3
+GET /api/margins/compare,91,4.82
+GET /api/margins/compare,92,4.87
+GET /api/margins/compare,93,4.71
+GET /api/margins/compare,94,5.46
+GET /api/margins/compare,95,5.33
+GET /api/margins/compare,96,5.07
+GET /api/margins/compare,97,5.05
+GET /api/margins/compare,98,4.81
+GET /api/margins/compare,99,4.9
+GET /api/margins/compare,100,4.91
+GET /api/quality,1,4.33
+GET /api/quality,2,3.12
+GET /api/quality,3,2.41
+GET /api/quality,4,2.23
+GET /api/quality,5,2.03
+GET /api/quality,6,2.04
+GET /api/quality,7,1.95
+GET /api/quality,8,1.94
+GET /api/quality,9,1.96
+GET /api/quality,10,2.03
+GET /api/quality,11,1.91
+GET /api/quality,12,3.53
+GET /api/quality,13,2.03
+GET /api/quality,14,2.06
+GET /api/quality,15,1.95
+GET /api/quality,16,1.96
+GET /api/quality,17,2.0
+GET /api/quality,18,1.9
+GET /api/quality,19,2.27
+GET /api/quality,20,1.94
+GET /api/quality,21,1.86
+GET /api/quality,22,1.92
+GET /api/quality,23,1.87
+GET /api/quality,24,2.0
+GET /api/quality,25,2.18
+GET /api/quality,26,2.09
+GET /api/quality,27,2.11
+GET /api/quality,28,2.11
+GET /api/quality,29,1.96
+GET /api/quality,30,1.89
+GET /api/quality,31,1.98
+GET /api/quality,32,1.82
+GET /api/quality,33,1.96
+GET /api/quality,34,1.85
+GET /api/quality,35,1.85
+GET /api/quality,36,1.91
+GET /api/quality,37,1.81
+GET /api/quality,38,1.85
+GET /api/quality,39,2.11
+GET /api/quality,40,2.13
+GET /api/quality,41,1.98
+GET /api/quality,42,3.48
+GET /api/quality,43,3.13
+GET /api/quality,44,3.05
+GET /api/quality,45,1.97
+GET /api/quality,46,1.94
+GET /api/quality,47,1.87
+GET /api/quality,48,1.89
+GET /api/quality,49,1.88
+GET /api/quality,50,1.92
+GET /api/quality,51,1.96
+GET /api/quality,52,1.94
+GET /api/quality,53,1.88
+GET /api/quality,54,2.03
+GET /api/quality,55,1.87
+GET /api/quality,56,1.93
+GET /api/quality,57,2.02
+GET /api/quality,58,2.0
+GET /api/quality,59,2.37
+GET /api/quality,60,1.93
+GET /api/quality,61,1.87
+GET /api/quality,62,1.87
+GET /api/quality,63,1.83
+GET /api/quality,64,1.91
+GET /api/quality,65,2.01
+GET /api/quality,66,2.02
+GET /api/quality,67,1.9
+GET /api/quality,68,2.0
+GET /api/quality,69,2.03
+GET /api/quality,70,2.11
+GET /api/quality,71,1.86
+GET /api/quality,72,1.9
+GET /api/quality,73,2.05
+GET /api/quality,74,3.16
+GET /api/quality,75,2.7
+GET /api/quality,76,2.0
+GET /api/quality,77,1.89
+GET /api/quality,78,1.93
+GET /api/quality,79,1.88
+GET /api/quality,80,1.99
+GET /api/quality,81,1.94
+GET /api/quality,82,1.99
+GET /api/quality,83,2.32
+GET /api/quality,84,1.98
+GET /api/quality,85,2.25
+GET /api/quality,86,1.9
+GET /api/quality,87,1.96
+GET /api/quality,88,1.94
+GET /api/quality,89,2.06
+GET /api/quality,90,1.97
+GET /api/quality,91,2.0
+GET /api/quality,92,2.08
+GET /api/quality,93,2.03
+GET /api/quality,94,1.92
+GET /api/quality,95,2.05
+GET /api/quality,96,1.98
+GET /api/quality,97,1.99
+GET /api/quality,98,2.27
+GET /api/quality,99,2.02
+GET /api/quality,100,3.05

@@ -1,0 +1,5 @@
+allowance_id,site_id,role,allowance_type,daily_amount,currency,valid_from,valid_to
+1,SITE-A001,,travel,24.41,GBP,2026-02-02,2026-03-27
+2,SITE-A002,,travel,20.01,GBP,2026-02-02,2026-03-27
+3,SITE-A002,,lodge,43.01,GBP,2026-02-02,2026-03-27
+4,SITE-A003,,travel,24.07,GBP,2026-02-02,2026-03-27

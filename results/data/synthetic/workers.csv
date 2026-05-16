@@ -1,0 +1,71 @@
+worker_id,first_name,last_name,role,email,is_active
+WRK-0001,Daniel,Wright,Supervisor,,True
+WRK-0002,Gary,Martin,Labourer,,True
+WRK-0003,Arturas,Campbell,Scaffolder,,True
+WRK-0004,Liam,Williams,Scaffolder,,True
+WRK-0005,Craig,Bernard,Skilled Tradesperson,,True
+WRK-0006,Martin,Murray,Skilled Tradesperson,,True
+WRK-0007,Robert,Jones,Insulation Engineer,,True
+WRK-0008,Craig,Williams,Insulation Engineer,,True
+WRK-0009,Daniel,Clarke,Insulation Engineer,,True
+WRK-0010,Arturas,Kazlauskas,Labourer,,True
+WRK-0011,Chris,Wright,Labourer,,True
+WRK-0012,Alan,Jonaitis,Labourer,,True
+WRK-0013,Robert,Kelly,Labourer,,True
+WRK-0014,Antoine,Stankevicius,Insulation Engineer,,True
+WRK-0015,Chris,Green,Insulation Engineer,,True
+WRK-0016,Neil,Petit,Supervisor,,True
+WRK-0017,Ian,Jonaitis,Skilled Tradesperson,,True
+WRK-0018,Michael,Evans,Labourer,,True
+WRK-0019,Adam,Clarke,Scaffolder,,True
+WRK-0020,Robert,Davies,Labourer,,True
+WRK-0021,Adam,Davies,Skilled Tradesperson,,True
+WRK-0022,Tomas,Laurent,Supervisor,,True
+WRK-0023,Andrew,Thomas,Supervisor,,True
+WRK-0024,Kevin,Stankevicius,Insulation Engineer,,True
+WRK-0025,Antoine,Thomas,Skilled Tradesperson,,True
+WRK-0026,Mantas,Laurent,Skilled Tradesperson,,True
+WRK-0027,Tomas,Wright,Skilled Tradesperson,,True
+WRK-0028,Mark,Hill,Insulation Engineer,,True
+WRK-0029,Thomas,Dubois,Supervisor,,True
+WRK-0030,Paul,Taylor,Scaffolder,,True
+WRK-0031,Mantas,Kelly,Insulation Engineer,,True
+WRK-0032,Liam,Clarke,Scaffolder,,True
+WRK-0033,Arturas,Hill,Skilled Tradesperson,,True
+WRK-0034,Romain,Moreau,Labourer,,True
+WRK-0035,Paul,Jonaitis,Scaffolder,,True
+WRK-0036,Neil,Dubois,Skilled Tradesperson,,True
+WRK-0037,Paul,Roberts,Labourer,,True
+WRK-0038,Chris,Green,Supervisor,,True
+WRK-0039,Gary,Hill,Scaffolder,,True
+WRK-0040,Pierre,Petit,Insulation Engineer,,True
+WRK-0041,Ryan,Bernard,Scaffolder,,True
+WRK-0042,Peter,Taylor,Skilled Tradesperson,,True
+WRK-0043,Chris,Campbell,Labourer,,True
+WRK-0044,James,Kelly,Skilled Tradesperson,,True
+WRK-0045,Edgaras,Smith,Labourer,,True
+WRK-0046,Martin,Laurent,Scaffolder,,True
+WRK-0047,Kevin,Jones,Labourer,,True
+WRK-0048,Thomas,Williams,Insulation Engineer,,True
+WRK-0049,Robert,Dubois,Supervisor,,True
+WRK-0050,Mark,Taylor,Skilled Tradesperson,,True
+WRK-0051,Romain,Wilson,Supervisor,,True
+WRK-0052,Jean,Moreau,Labourer,,True
+WRK-0053,Mantas,Davies,Skilled Tradesperson,,True
+WRK-0054,Peter,Paulauskas,Skilled Tradesperson,,True
+WRK-0055,Tomas,Jonaitis,Labourer,,True
+WRK-0056,Darius,Laurent,Labourer,,True
+WRK-0057,Darius,Brown,Skilled Tradesperson,,True
+WRK-0058,Ian,Williams,Insulation Engineer,,True
+WRK-0059,John,Murray,Labourer,,True
+WRK-0060,Ian,Murray,Skilled Tradesperson,,True
+WRK-0061,James,Williams,Insulation Engineer,,True
+WRK-0062,Ian,Williams,Scaffolder,,True
+WRK-0063,Lee,Williams,Scaffolder,,True
+WRK-0064,Kevin,Thomas,Skilled Tradesperson,,True
+WRK-0065,Alan,Campbell,Supervisor,,True
+WRK-0066,Mindaugas,Evans,Insulation Engineer,,True
+WRK-0067,Rokas,Davies,Supervisor,,True
+WRK-0068,Daniel,Jonaitis,Scaffolder,,True
+WRK-0069,Scott,Hall,Supervisor,,True
+WRK-0070,Arturas,Moreau,Supervisor,,True

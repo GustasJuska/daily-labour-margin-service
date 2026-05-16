@@ -1,0 +1,69 @@
+rate_id,client_name,role,site_id,hourly_rate,currency,valid_from,valid_to
+1,Atlas Building Group,Insulation Engineer,SITE-001,27.7,GBP,2025-09-01,2026-04-30
+2,Atlas Building Group,Labourer,SITE-001,22.08,GBP,2025-09-01,2025-12-27
+3,Atlas Building Group,Labourer,SITE-001,23.06,GBP,2025-12-28,2026-04-30
+4,Atlas Building Group,Scaffolder,SITE-001,28.1,GBP,2025-09-01,2026-04-30
+5,Atlas Building Group,Skilled Tradesperson,SITE-001,29.13,GBP,2025-09-01,2026-04-30
+6,Atlas Building Group,Supervisor,SITE-001,32.77,GBP,2025-09-01,2026-04-30
+7,Pinnacle Developments,Insulation Engineer,SITE-002,29.0,GBP,2025-09-01,2026-04-30
+8,Pinnacle Developments,Labourer,SITE-002,22.57,GBP,2025-09-01,2026-04-30
+9,Pinnacle Developments,Scaffolder,SITE-002,25.38,GBP,2025-09-01,2026-04-30
+10,Pinnacle Developments,Skilled Tradesperson,SITE-002,28.36,GBP,2025-09-01,2026-04-30
+11,Centurion Projects,Insulation Engineer,SITE-003,30.26,GBP,2025-09-01,2026-04-30
+12,Centurion Projects,Skilled Tradesperson,SITE-003,22.9,GBP,2025-09-01,2026-04-30
+13,Centurion Projects,Supervisor,SITE-003,32.58,GBP,2025-09-01,2026-04-30
+14,Atlas Building Group,Insulation Engineer,SITE-004,26.36,GBP,2025-09-01,2026-04-30
+15,Atlas Building Group,Labourer,SITE-004,23.9,GBP,2025-09-01,2026-04-30
+16,Atlas Building Group,Scaffolder,SITE-004,32.26,GBP,2025-09-01,2026-04-30
+17,Atlas Building Group,Skilled Tradesperson,SITE-004,25.06,GBP,2025-09-01,2026-04-30
+18,Atlas Building Group,Supervisor,SITE-004,33.08,GBP,2025-09-01,2025-12-05
+19,Atlas Building Group,Supervisor,SITE-004,34.84,GBP,2025-12-06,2026-04-30
+20,Vanguard Infrastructure,Labourer,SITE-005,22.33,GBP,2025-09-01,2026-03-20
+21,Vanguard Infrastructure,Labourer,SITE-005,23.79,GBP,2026-03-21,2026-04-30
+22,Vanguard Infrastructure,Scaffolder,SITE-005,29.11,GBP,2025-09-01,2026-01-04
+23,Vanguard Infrastructure,Scaffolder,SITE-005,30.51,GBP,2026-01-05,2026-04-30
+24,Vanguard Infrastructure,Skilled Tradesperson,SITE-005,24.81,GBP,2025-09-01,2025-12-05
+25,Vanguard Infrastructure,Skilled Tradesperson,SITE-005,25.68,GBP,2025-12-06,2026-04-30
+26,Vanguard Infrastructure,Supervisor,SITE-005,37.94,GBP,2025-09-01,2025-12-07
+27,Vanguard Infrastructure,Supervisor,SITE-005,39.61,GBP,2025-12-08,2026-04-30
+28,Meridian Construction,Insulation Engineer,SITE-006,29.13,GBP,2025-09-01,2026-04-30
+29,Centurion Projects,Insulation Engineer,SITE-007,21.78,GBP,2025-09-01,2026-02-09
+30,Centurion Projects,Insulation Engineer,SITE-007,23.46,GBP,2026-02-10,2026-04-30
+31,Centurion Projects,Labourer,SITE-007,22.09,GBP,2025-09-01,2026-02-08
+32,Centurion Projects,Labourer,SITE-007,23.54,GBP,2026-02-09,2026-04-30
+33,Centurion Projects,Scaffolder,SITE-007,27.29,GBP,2025-09-01,2026-04-30
+34,Centurion Projects,Skilled Tradesperson,SITE-007,27.47,GBP,2025-09-01,2026-04-30
+35,Meridian Construction,Insulation Engineer,SITE-008,29.99,GBP,2025-09-01,2026-04-30
+36,Meridian Construction,Labourer,SITE-008,24.15,GBP,2025-09-01,2026-04-30
+37,Meridian Construction,Supervisor,SITE-008,31.01,GBP,2025-09-01,2026-04-30
+38,Vanguard Infrastructure,Insulation Engineer,SITE-009,28.74,GBP,2025-09-01,2026-04-30
+39,Vanguard Infrastructure,Labourer,SITE-009,23.41,GBP,2025-09-01,2025-12-26
+40,Vanguard Infrastructure,Labourer,SITE-009,24.25,GBP,2025-12-27,2026-04-30
+41,Vanguard Infrastructure,Scaffolder,SITE-009,31.52,GBP,2025-09-01,2026-02-07
+42,Vanguard Infrastructure,Scaffolder,SITE-009,32.29,GBP,2026-02-08,2026-04-30
+43,Vanguard Infrastructure,Skilled Tradesperson,SITE-009,24.52,GBP,2025-09-01,2026-04-30
+44,Vanguard Infrastructure,Supervisor,SITE-009,33.7,GBP,2025-09-01,2026-04-30
+45,Sterling Build Co,Labourer,SITE-010,21.29,GBP,2025-09-01,2026-04-30
+46,Sterling Build Co,Scaffolder,SITE-010,29.75,GBP,2025-09-01,2026-04-30
+47,Sterling Build Co,Skilled Tradesperson,SITE-010,32.42,GBP,2025-09-01,2026-04-30
+48,Meridian Construction,Labourer,SITE-011,25.78,GBP,2025-09-01,2026-04-30
+49,Meridian Construction,Scaffolder,SITE-011,29.3,GBP,2025-09-01,2026-04-30
+50,Meridian Construction,Skilled Tradesperson,SITE-011,29.39,GBP,2025-09-01,2026-04-30
+51,Meridian Construction,Supervisor,SITE-011,34.95,GBP,2025-09-01,2026-04-30
+52,Vanguard Infrastructure,Labourer,SITE-012,21.91,GBP,2025-09-01,2025-12-20
+53,Vanguard Infrastructure,Labourer,SITE-012,23.39,GBP,2025-12-21,2026-04-30
+54,Vanguard Infrastructure,Scaffolder,SITE-012,30.18,GBP,2025-09-01,2026-04-30
+55,Vanguard Infrastructure,Supervisor,SITE-012,36.18,GBP,2025-09-01,2026-04-30
+56,Pinnacle Developments,Labourer,SITE-013,22.77,GBP,2025-09-01,2026-04-30
+57,Pinnacle Developments,Scaffolder,SITE-013,26.83,GBP,2025-09-01,2026-04-30
+58,Pinnacle Developments,Skilled Tradesperson,SITE-013,27.14,GBP,2025-09-01,2026-04-30
+59,Pinnacle Developments,Supervisor,SITE-013,32.18,GBP,2025-09-01,2026-04-30
+60,Centurion Projects,Insulation Engineer,SITE-014,27.5,GBP,2025-09-01,2026-04-30
+61,Centurion Projects,Labourer,SITE-014,21.09,GBP,2025-09-01,2026-02-23
+62,Centurion Projects,Labourer,SITE-014,22.57,GBP,2026-02-24,2026-04-30
+63,Centurion Projects,Supervisor,SITE-014,33.56,GBP,2025-09-01,2026-04-30
+64,Atlas Building Group,Insulation Engineer,SITE-015,30.91,GBP,2025-09-01,2026-04-30
+65,Atlas Building Group,Scaffolder,SITE-015,31.71,GBP,2025-09-01,2026-03-05
+66,Atlas Building Group,Scaffolder,SITE-015,32.68,GBP,2026-03-06,2026-04-30
+67,Atlas Building Group,Skilled Tradesperson,SITE-015,27.73,GBP,2025-09-01,2026-04-30
+68,Atlas Building Group,Supervisor,SITE-015,33.44,GBP,2025-09-01,2026-04-30

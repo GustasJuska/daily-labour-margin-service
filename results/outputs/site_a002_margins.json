@@ -1,0 +1,488 @@
+[
+    {
+        "work_date": "2026-02-02",
+        "total_cost": 7841.88,
+        "total_revenue": 7466.92,
+        "margin_amount": -374.95,
+        "margin_pct": -5.02,
+        "worker_count": 28,
+        "total_hours": 278.0
+    },
+    {
+        "work_date": "2026-02-03",
+        "total_cost": 7083.52,
+        "total_revenue": 6762.93,
+        "margin_amount": -320.6,
+        "margin_pct": -4.74,
+        "worker_count": 25,
+        "total_hours": 249.5
+    },
+    {
+        "work_date": "2026-02-04",
+        "total_cost": 8048.64,
+        "total_revenue": 7688.11,
+        "margin_amount": -360.53,
+        "margin_pct": -4.69,
+        "worker_count": 29,
+        "total_hours": 284.0
+    },
+    {
+        "work_date": "2026-02-05",
+        "total_cost": 7976.37,
+        "total_revenue": 7641.15,
+        "margin_amount": -335.23,
+        "margin_pct": -4.39,
+        "worker_count": 29,
+        "total_hours": 283.5
+    },
+    {
+        "work_date": "2026-02-06",
+        "total_cost": 8085.85,
+        "total_revenue": 7727.25,
+        "margin_amount": -358.61,
+        "margin_pct": -4.64,
+        "worker_count": 29,
+        "total_hours": 285.0
+    },
+    {
+        "work_date": "2026-02-07",
+        "total_cost": 3319.88,
+        "total_revenue": 3287.62,
+        "margin_amount": -32.26,
+        "margin_pct": -0.98,
+        "worker_count": 10,
+        "total_hours": 80.0
+    },
+    {
+        "work_date": "2026-02-08",
+        "total_cost": 323.3,
+        "total_revenue": 297.96,
+        "margin_amount": -25.34,
+        "margin_pct": -8.5,
+        "worker_count": 1,
+        "total_hours": 6.0
+    },
+    {
+        "work_date": "2026-02-09",
+        "total_cost": 7969.38,
+        "total_revenue": 7612.59,
+        "margin_amount": -356.79,
+        "margin_pct": -4.69,
+        "worker_count": 29,
+        "total_hours": 283.5
+    },
+    {
+        "work_date": "2026-02-10",
+        "total_cost": 7827.52,
+        "total_revenue": 7497.02,
+        "margin_amount": -330.51,
+        "margin_pct": -4.41,
+        "worker_count": 28,
+        "total_hours": 277.0
+    },
+    {
+        "work_date": "2026-02-11",
+        "total_cost": 7859.49,
+        "total_revenue": 7499.89,
+        "margin_amount": -359.61,
+        "margin_pct": -4.79,
+        "worker_count": 28,
+        "total_hours": 275.5
+    },
+    {
+        "work_date": "2026-02-12",
+        "total_cost": 7872.66,
+        "total_revenue": 7527.94,
+        "margin_amount": -344.73,
+        "margin_pct": -4.58,
+        "worker_count": 28,
+        "total_hours": 278.5
+    },
+    {
+        "work_date": "2026-02-13",
+        "total_cost": 8231.01,
+        "total_revenue": 7860.73,
+        "margin_amount": -370.28,
+        "margin_pct": -4.71,
+        "worker_count": 29,
+        "total_hours": 288.5
+    },
+    {
+        "work_date": "2026-02-14",
+        "total_cost": 3212.47,
+        "total_revenue": 3164.19,
+        "margin_amount": -48.27,
+        "margin_pct": -1.53,
+        "worker_count": 10,
+        "total_hours": 78.0
+    },
+    {
+        "work_date": "2026-02-15",
+        "total_cost": 605.82,
+        "total_revenue": 658.7,
+        "margin_amount": 52.88,
+        "margin_pct": 8.03,
+        "worker_count": 2,
+        "total_hours": 13.0
+    },
+    {
+        "work_date": "2026-02-16",
+        "total_cost": 7552.63,
+        "total_revenue": 7199.64,
+        "margin_amount": -353.0,
+        "margin_pct": -4.9,
+        "worker_count": 27,
+        "total_hours": 266.5
+    },
+    {
+        "work_date": "2026-02-17",
+        "total_cost": 8195.95,
+        "total_revenue": 7861.23,
+        "margin_amount": -334.73,
+        "margin_pct": -4.26,
+        "worker_count": 29,
+        "total_hours": 289.5
+    },
+    {
+        "work_date": "2026-02-18",
+        "total_cost": 8388.14,
+        "total_revenue": 8008.09,
+        "margin_amount": -380.05,
+        "margin_pct": -4.75,
+        "worker_count": 30,
+        "total_hours": 296.5
+    },
+    {
+        "work_date": "2026-02-19",
+        "total_cost": 7838.97,
+        "total_revenue": 7499.45,
+        "margin_amount": -339.52,
+        "margin_pct": -4.53,
+        "worker_count": 28,
+        "total_hours": 280.0
+    },
+    {
+        "work_date": "2026-02-20",
+        "total_cost": 7019.52,
+        "total_revenue": 6712.34,
+        "margin_amount": -307.19,
+        "margin_pct": -4.58,
+        "worker_count": 25,
+        "total_hours": 246.5
+    },
+    {
+        "work_date": "2026-02-21",
+        "total_cost": 3811.66,
+        "total_revenue": 3883.97,
+        "margin_amount": 72.3,
+        "margin_pct": 1.86,
+        "worker_count": 12,
+        "total_hours": 97.0
+    },
+    {
+        "work_date": "2026-02-22",
+        "total_cost": 344.0,
+        "total_revenue": 347.62,
+        "margin_amount": 3.62,
+        "margin_pct": 1.04,
+        "worker_count": 1,
+        "total_hours": 7.0
+    },
+    {
+        "work_date": "2026-02-23",
+        "total_cost": 8118.6,
+        "total_revenue": 7767.0,
+        "margin_amount": -351.61,
+        "margin_pct": -4.53,
+        "worker_count": 29,
+        "total_hours": 287.0
+    },
+    {
+        "work_date": "2026-02-24",
+        "total_cost": 7971.35,
+        "total_revenue": 7568.94,
+        "margin_amount": -402.42,
+        "margin_pct": -5.32,
+        "worker_count": 29,
+        "total_hours": 278.0
+    },
+    {
+        "work_date": "2026-02-25",
+        "total_cost": 8386.23,
+        "total_revenue": 7969.51,
+        "margin_amount": -416.71,
+        "margin_pct": -5.23,
+        "worker_count": 30,
+        "total_hours": 295.5
+    },
+    {
+        "work_date": "2026-02-26",
+        "total_cost": 8108.27,
+        "total_revenue": 7686.42,
+        "margin_amount": -421.85,
+        "margin_pct": -5.49,
+        "worker_count": 29,
+        "total_hours": 284.5
+    },
+    {
+        "work_date": "2026-02-27",
+        "total_cost": 8248.39,
+        "total_revenue": 7842.12,
+        "margin_amount": -406.26,
+        "margin_pct": -5.18,
+        "worker_count": 29,
+        "total_hours": 290.0
+    },
+    {
+        "work_date": "2026-02-28",
+        "total_cost": 4051.32,
+        "total_revenue": 4023.82,
+        "margin_amount": -27.5,
+        "margin_pct": -0.68,
+        "worker_count": 13,
+        "total_hours": 105.0
+    },
+    {
+        "work_date": "2026-03-01",
+        "total_cost": 1153.9,
+        "total_revenue": 1230.88,
+        "margin_amount": 76.98,
+        "margin_pct": 6.25,
+        "worker_count": 3,
+        "total_hours": 22.0
+    },
+    {
+        "work_date": "2026-03-02",
+        "total_cost": 7989.94,
+        "total_revenue": 7497.26,
+        "margin_amount": -492.68,
+        "margin_pct": -6.57,
+        "worker_count": 29,
+        "total_hours": 277.5
+    },
+    {
+        "work_date": "2026-03-03",
+        "total_cost": 8561.4,
+        "total_revenue": 8124.03,
+        "margin_amount": -437.37,
+        "margin_pct": -5.38,
+        "worker_count": 30,
+        "total_hours": 300.5
+    },
+    {
+        "work_date": "2026-03-04",
+        "total_cost": 8271.63,
+        "total_revenue": 7801.31,
+        "margin_amount": -470.32,
+        "margin_pct": -6.03,
+        "worker_count": 29,
+        "total_hours": 288.5
+    },
+    {
+        "work_date": "2026-03-05",
+        "total_cost": 7563.88,
+        "total_revenue": 7073.47,
+        "margin_amount": -490.42,
+        "margin_pct": -6.93,
+        "worker_count": 26,
+        "total_hours": 260.5
+    },
+    {
+        "work_date": "2026-03-06",
+        "total_cost": 7896.82,
+        "total_revenue": 7400.03,
+        "margin_amount": -496.79,
+        "margin_pct": -6.71,
+        "worker_count": 28,
+        "total_hours": 272.5
+    },
+    {
+        "work_date": "2026-03-07",
+        "total_cost": 4010.97,
+        "total_revenue": 3956.3,
+        "margin_amount": -54.67,
+        "margin_pct": -1.38,
+        "worker_count": 12,
+        "total_hours": 97.0
+    },
+    {
+        "work_date": "2026-03-08",
+        "total_cost": 480.64,
+        "total_revenue": 461.86,
+        "margin_amount": -18.78,
+        "margin_pct": -4.07,
+        "worker_count": 1,
+        "total_hours": 7.0
+    },
+    {
+        "work_date": "2026-03-09",
+        "total_cost": 8413.45,
+        "total_revenue": 7928.31,
+        "margin_amount": -485.13,
+        "margin_pct": -6.12,
+        "worker_count": 30,
+        "total_hours": 293.0
+    },
+    {
+        "work_date": "2026-03-10",
+        "total_cost": 7902.3,
+        "total_revenue": 7476.34,
+        "margin_amount": -425.96,
+        "margin_pct": -5.7,
+        "worker_count": 28,
+        "total_hours": 278.5
+    },
+    {
+        "work_date": "2026-03-11",
+        "total_cost": 8073.18,
+        "total_revenue": 7607.44,
+        "margin_amount": -465.74,
+        "margin_pct": -6.12,
+        "worker_count": 29,
+        "total_hours": 284.0
+    },
+    {
+        "work_date": "2026-03-12",
+        "total_cost": 8098.48,
+        "total_revenue": 7622.05,
+        "margin_amount": -476.44,
+        "margin_pct": -6.25,
+        "worker_count": 29,
+        "total_hours": 282.0
+    },
+    {
+        "work_date": "2026-03-13",
+        "total_cost": 7547.03,
+        "total_revenue": 7216.14,
+        "margin_amount": -330.9,
+        "margin_pct": -4.59,
+        "worker_count": 27,
+        "total_hours": 269.0
+    },
+    {
+        "work_date": "2026-03-14",
+        "total_cost": 2963.64,
+        "total_revenue": 2968.24,
+        "margin_amount": 4.61,
+        "margin_pct": 0.16,
+        "worker_count": 9,
+        "total_hours": 72.0
+    },
+    {
+        "work_date": "2026-03-15",
+        "total_cost": 344.0,
+        "total_revenue": 347.62,
+        "margin_amount": 3.62,
+        "margin_pct": 1.04,
+        "worker_count": 1,
+        "total_hours": 7.0
+    },
+    {
+        "work_date": "2026-03-16",
+        "total_cost": 8128.53,
+        "total_revenue": 7655.93,
+        "margin_amount": -472.6,
+        "margin_pct": -6.17,
+        "worker_count": 29,
+        "total_hours": 281.5
+    },
+    {
+        "work_date": "2026-03-17",
+        "total_cost": 8311.7,
+        "total_revenue": 7850.7,
+        "margin_amount": -461.0,
+        "margin_pct": -5.87,
+        "worker_count": 29,
+        "total_hours": 290.0
+    },
+    {
+        "work_date": "2026-03-18",
+        "total_cost": 8176.51,
+        "total_revenue": 7679.96,
+        "margin_amount": -496.55,
+        "margin_pct": -6.47,
+        "worker_count": 29,
+        "total_hours": 284.5
+    },
+    {
+        "work_date": "2026-03-19",
+        "total_cost": 8125.34,
+        "total_revenue": 7699.95,
+        "margin_amount": -425.38,
+        "margin_pct": -5.52,
+        "worker_count": 29,
+        "total_hours": 284.5
+    },
+    {
+        "work_date": "2026-03-20",
+        "total_cost": 8402.73,
+        "total_revenue": 7937.77,
+        "margin_amount": -464.95,
+        "margin_pct": -5.86,
+        "worker_count": 29,
+        "total_hours": 293.5
+    },
+    {
+        "work_date": "2026-03-21",
+        "total_cost": 2838.79,
+        "total_revenue": 2811.53,
+        "margin_amount": -27.27,
+        "margin_pct": -0.97,
+        "worker_count": 8,
+        "total_hours": 65.0
+    },
+    {
+        "work_date": "2026-03-22",
+        "total_cost": 304.7,
+        "total_revenue": 330.96,
+        "margin_amount": 26.26,
+        "margin_pct": 7.93,
+        "worker_count": 1,
+        "total_hours": 6.0
+    },
+    {
+        "work_date": "2026-03-23",
+        "total_cost": 8222.5,
+        "total_revenue": 7777.03,
+        "margin_amount": -445.48,
+        "margin_pct": -5.73,
+        "worker_count": 29,
+        "total_hours": 286.5
+    },
+    {
+        "work_date": "2026-03-24",
+        "total_cost": 7970.91,
+        "total_revenue": 7496.18,
+        "margin_amount": -474.74,
+        "margin_pct": -6.33,
+        "worker_count": 28,
+        "total_hours": 279.0
+    },
+    {
+        "work_date": "2026-03-25",
+        "total_cost": 8171.2,
+        "total_revenue": 7670.81,
+        "margin_amount": -500.39,
+        "margin_pct": -6.52,
+        "worker_count": 29,
+        "total_hours": 282.5
+    },
+    {
+        "work_date": "2026-03-26",
+        "total_cost": 7694.64,
+        "total_revenue": 7244.93,
+        "margin_amount": -449.71,
+        "margin_pct": -6.21,
+        "worker_count": 27,
+        "total_hours": 264.5
+    },
+    {
+        "work_date": "2026-03-27",
+        "total_cost": 8319.58,
+        "total_revenue": 7910.31,
+        "margin_amount": -409.28,
+        "margin_pct": -5.17,
+        "worker_count": 29,
+        "total_hours": 291.5
+    }
+]

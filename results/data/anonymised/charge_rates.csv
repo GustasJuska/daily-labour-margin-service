@@ -1,0 +1,16 @@
+rate_id,client_name,role,site_id,hourly_rate,currency,valid_from,valid_to
+1,Redwood Contracting,Insulation Engineer,SITE-A001,26.02,GBP,2026-02-02,2026-03-27
+2,Redwood Contracting,Labourer,SITE-A001,22.8,GBP,2026-02-02,2026-03-27
+3,Redwood Contracting,Scaffolder,SITE-A001,29.88,GBP,2026-02-02,2026-03-27
+4,Redwood Contracting,Skilled Tradesperson,SITE-A001,26.52,GBP,2026-02-02,2026-03-27
+5,Redwood Contracting,Supervisor,SITE-A001,34.88,GBP,2026-02-02,2026-03-27
+6,Ironbridge Build,Insulation Engineer,SITE-A002,27.06,GBP,2026-02-02,2026-03-27
+7,Ironbridge Build,Labourer,SITE-A002,23.41,GBP,2026-02-02,2026-03-27
+8,Ironbridge Build,Scaffolder,SITE-A002,27.58,GBP,2026-02-02,2026-03-27
+9,Ironbridge Build,Skilled Tradesperson,SITE-A002,24.83,GBP,2026-02-02,2026-03-27
+10,Ironbridge Build,Supervisor,SITE-A002,32.99,GBP,2026-02-02,2026-03-27
+11,Keystone Projects,Insulation Engineer,SITE-A003,24.68,GBP,2026-02-02,2026-03-27
+12,Keystone Projects,Labourer,SITE-A003,22.63,GBP,2026-02-02,2026-03-27
+13,Keystone Projects,Scaffolder,SITE-A003,31.05,GBP,2026-02-02,2026-03-27
+14,Keystone Projects,Skilled Tradesperson,SITE-A003,28.87,GBP,2026-02-02,2026-03-27
+15,Keystone Projects,Supervisor,SITE-A003,32.07,GBP,2026-02-02,2026-03-27

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+dashboard/
+data/
+results/
+tests/
+scripts/
+.git/
+.github/
+*.md
+.DS_Store

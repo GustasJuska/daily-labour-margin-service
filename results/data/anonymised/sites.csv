@@ -1,0 +1,4 @@
+site_id,site_name,client_name,location,is_active
+SITE-A001,Project Alpha,Redwood Contracting,Sheffield,True
+SITE-A002,Project Beta,Ironbridge Build,Hull,True
+SITE-A003,Project Gamma,Keystone Projects,Sheffield,True

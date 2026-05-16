@@ -1,0 +1,16 @@
+site_id,site_name,client_name,location,is_active
+SITE-001,Riverside Office Complex,Atlas Building Group,London,True
+SITE-002,Northern Distribution Centre,Pinnacle Developments,Birmingham,True
+SITE-003,City Hospital Extension,Centurion Projects,Leeds,True
+SITE-004,Harbour View Apartments,Atlas Building Group,Manchester,True
+SITE-005,Motorway Bridge Repair,Vanguard Infrastructure,London,True
+SITE-006,Tech Campus Phase 2,Meridian Construction,Manchester,True
+SITE-007,Airport Terminal Works,Centurion Projects,Birmingham,True
+SITE-008,Rail Depot Upgrade,Meridian Construction,Birmingham,True
+SITE-009,Shopping Centre Refit,Vanguard Infrastructure,Birmingham,True
+SITE-010,University Science Block,Sterling Build Co,Bristol,True
+SITE-011,Waterfront Hotel Build,Meridian Construction,Leeds,True
+SITE-012,Industrial Estate Unit 7,Vanguard Infrastructure,Newcastle,True
+SITE-013,School Expansion Project,Pinnacle Developments,Leeds,True
+SITE-014,Council Housing Block C,Centurion Projects,Newcastle,True
+SITE-015,Energy Plant Maintenance,Atlas Building Group,Manchester,True

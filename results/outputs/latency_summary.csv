@@ -1,0 +1,6 @@
+endpoint,min_ms,mean_ms,p50_ms,p95_ms,p99_ms,max_ms,stddev_ms,pass
+GET /api/sites,9.72,10.26,10.18,10.96,11.93,11.93,0.4,PASS
+GET /api/margins/SITE-001,3.05,3.71,3.28,4.47,20.64,20.64,1.86,PASS
+GET /api/margins/SITE-001 (filtered),1.53,1.73,1.64,2.28,2.83,2.83,0.22,PASS
+GET /api/margins/compare,4.42,5.22,4.8,5.99,20.93,20.93,2.22,PASS
+GET /api/quality,1.81,2.11,1.98,3.13,4.33,4.33,0.41,PASS

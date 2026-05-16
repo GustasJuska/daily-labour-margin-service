@@ -1,0 +1,182 @@
+[
+    {
+        "site_id": "SITE-001",
+        "site_name": "Riverside Office Complex",
+        "client_name": "Atlas Building Group",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": 2.59,
+        "avg_margin_pct_7d": 2.33,
+        "latest_worker_count": 9,
+        "status": "red"
+    },
+    {
+        "site_id": "SITE-002",
+        "site_name": "Northern Distribution Centre",
+        "client_name": "Pinnacle Developments",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": 9.07,
+        "avg_margin_pct_7d": 10.52,
+        "latest_worker_count": 4,
+        "status": "amber"
+    },
+    {
+        "site_id": "SITE-003",
+        "site_name": "City Hospital Extension",
+        "client_name": "Centurion Projects",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": -4.36,
+        "avg_margin_pct_7d": -3.68,
+        "latest_worker_count": 4,
+        "status": "red"
+    },
+    {
+        "site_id": "SITE-004",
+        "site_name": "Harbour View Apartments",
+        "client_name": "Atlas Building Group",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": 7.02,
+        "avg_margin_pct_7d": 5.73,
+        "latest_worker_count": 7,
+        "status": "amber"
+    },
+    {
+        "site_id": "SITE-005",
+        "site_name": "Motorway Bridge Repair",
+        "client_name": "Vanguard Infrastructure",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": -7.96,
+        "avg_margin_pct_7d": -6.16,
+        "latest_worker_count": 3,
+        "status": "red"
+    },
+    {
+        "site_id": "SITE-006",
+        "site_name": "Tech Campus Phase 2",
+        "client_name": "Meridian Construction",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": 2.91,
+        "avg_margin_pct_7d": 2.97,
+        "latest_worker_count": 1,
+        "status": "red"
+    },
+    {
+        "site_id": "SITE-007",
+        "site_name": "Airport Terminal Works",
+        "client_name": "Centurion Projects",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": 10.42,
+        "avg_margin_pct_7d": 9.6,
+        "latest_worker_count": 4,
+        "status": "amber"
+    },
+    {
+        "site_id": "SITE-008",
+        "site_name": "Rail Depot Upgrade",
+        "client_name": "Meridian Construction",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": -2.01,
+        "avg_margin_pct_7d": -0.8,
+        "latest_worker_count": 2,
+        "status": "red"
+    },
+    {
+        "site_id": "SITE-009",
+        "site_name": "Shopping Centre Refit",
+        "client_name": "Vanguard Infrastructure",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": 8.25,
+        "avg_margin_pct_7d": 7.64,
+        "latest_worker_count": 4,
+        "status": "amber"
+    },
+    {
+        "site_id": "SITE-010",
+        "site_name": "University Science Block",
+        "client_name": "Sterling Build Co",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": 8.48,
+        "avg_margin_pct_7d": 9.55,
+        "latest_worker_count": 4,
+        "status": "amber"
+    },
+    {
+        "site_id": "SITE-011",
+        "site_name": "Waterfront Hotel Build",
+        "client_name": "Meridian Construction",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": -0.11,
+        "avg_margin_pct_7d": 0.08,
+        "latest_worker_count": 6,
+        "status": "red"
+    },
+    {
+        "site_id": "SITE-012",
+        "site_name": "Industrial Estate Unit 7",
+        "client_name": "Vanguard Infrastructure",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": 13.14,
+        "avg_margin_pct_7d": 13.62,
+        "latest_worker_count": 3,
+        "status": "amber"
+    },
+    {
+        "site_id": "SITE-013",
+        "site_name": "School Expansion Project",
+        "client_name": "Pinnacle Developments",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": 7.69,
+        "avg_margin_pct_7d": 9.44,
+        "latest_worker_count": 3,
+        "status": "amber"
+    },
+    {
+        "site_id": "SITE-014",
+        "site_name": "Council Housing Block C",
+        "client_name": "Centurion Projects",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": 5.97,
+        "avg_margin_pct_7d": 3.78,
+        "latest_worker_count": 5,
+        "status": "amber"
+    },
+    {
+        "site_id": "SITE-015",
+        "site_name": "Energy Plant Maintenance",
+        "client_name": "Atlas Building Group",
+        "latest_date": "2026-04-30",
+        "latest_margin_pct": -1.75,
+        "avg_margin_pct_7d": -1.48,
+        "latest_worker_count": 4,
+        "status": "red"
+    },
+    {
+        "site_id": "SITE-A001",
+        "site_name": "Project Alpha",
+        "client_name": "Redwood Contracting",
+        "latest_date": "2026-03-27",
+        "latest_margin_pct": 9.55,
+        "avg_margin_pct_7d": 9.22,
+        "latest_worker_count": 29,
+        "status": "amber"
+    },
+    {
+        "site_id": "SITE-A002",
+        "site_name": "Project Beta",
+        "client_name": "Ironbridge Build",
+        "latest_date": "2026-03-27",
+        "latest_margin_pct": -5.17,
+        "avg_margin_pct_7d": -3.29,
+        "latest_worker_count": 29,
+        "status": "red"
+    },
+    {
+        "site_id": "SITE-A003",
+        "site_name": "Project Gamma",
+        "client_name": "Keystone Projects",
+        "latest_date": "2026-03-27",
+        "latest_margin_pct": 10.32,
+        "avg_margin_pct_7d": 11.06,
+        "latest_worker_count": 29,
+        "status": "amber"
+    }
+]
